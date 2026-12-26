@@ -131,6 +131,11 @@ final class laramgr: ObservableObject {
         }
         
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
+            let savedMode = UserDefaults.standard.string(forKey: "kernelReadMode") ?? "bulk"
+            tm_set_read_mode(savedMode == "ane" ? TMReadModeANE : TMReadModeBulk)
+            DispatchQueue.main.async {
+                self?.logmsg("(settings) kernel read mode: \(savedMode)")
+            }
             let result = tm_run()
             
             DispatchQueue.main.async {

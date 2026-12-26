@@ -8,4 +8,5 @@ dependencies: \
   /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/DarwinFoundation3.modulemap \
   /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
   /Users/miron/Projects/lara/lara/kexploit/utils.h \
-  /Users/miron/Projects/lara/lara/kexploit/pe/xpaci.h
+  /Users/miron/Projects/lara/lara/kexploit/pe/xpaci.h \
+  /Users/miron/Projects/lara/lara/kexploit/offsets_profile.h

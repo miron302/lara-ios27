@@ -7,7 +7,7 @@
         "key": "Settings",
         "location": {
           "startingColumn": 30,
-          "startingLine": 210
+          "startingLine": 234
         }
       },
       {
@@ -15,7 +15,7 @@
         "key": "If keep alive is enabled, the app will continue running even if it is minimized.",
         "location": {
           "startingColumn": 91,
-          "startingLine": 175
+          "startingLine": 199
         }
       },
       {
@@ -23,7 +23,7 @@
         "key": "Display Mode lets you change the way app folders get displayed in the file manager.",
         "location": {
           "startingColumn": 97,
-          "startingLine": 193
+          "startingLine": 217
         }
       },
       {
@@ -31,7 +31,7 @@
         "key": "Credits",
         "location": {
           "startingColumn": 36,
-          "startingLine": 56
+          "startingLine": 65
         }
       },
       {
@@ -39,7 +39,7 @@
         "key": "",
         "location": {
           "startingColumn": 28,
-          "startingLine": 60
+          "startingLine": 69
         }
       },
       {
@@ -47,7 +47,39 @@
         "key": "Modify Offsets",
         "location": {
           "startingColumn": 36,
-          "startingLine": 67
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kernel Read Mode",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kernel Read Mode",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "ANE",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bulk",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 82
         }
       },
       {
@@ -55,7 +87,7 @@
         "key": "Remove Kernelcache",
         "location": {
           "startingColumn": 32,
-          "startingLine": 122
+          "startingLine": 146
         }
       },
       {
@@ -63,7 +95,7 @@
         "key": "Fetch Kernelcache",
         "location": {
           "startingColumn": 38,
-          "startingLine": 103
+          "startingLine": 127
         }
       },
       {
@@ -71,7 +103,7 @@
         "key": "Fetching Kernelcache...",
         "location": {
           "startingColumn": 42,
-          "startingLine": 98
+          "startingLine": 122
         }
       },
       {
@@ -79,7 +111,7 @@
         "key": "Import Kernelcache",
         "location": {
           "startingColumn": 36,
-          "startingLine": 115
+          "startingLine": 139
         }
       },
       {
@@ -87,7 +119,7 @@
         "key": "NOTE: You will have to click \"Run Exploit\" before you can fetch kernelcache.\n\nDeleting and refetching kernelcache may fix some issues. Try doing this before opening a GitHub issue or asking for support in our [Discord](https://discord.gg/gw8PcRF3Jr) server.",
         "location": {
           "startingColumn": 30,
-          "startingLine": 133
+          "startingLine": 157
         }
       },
       {
@@ -95,7 +127,7 @@
         "key": "Deleting and refetching kernelcache may fix some issues. Try doing this before opening a GitHub issue or asking for support in our [Discord](https://discord.gg/gw8PcRF3Jr) server.",
         "location": {
           "startingColumn": 30,
-          "startingLine": 135
+          "startingLine": 159
         }
       },
       {
@@ -103,7 +135,7 @@
         "key": "How to obtain a kernelcache (macOS)",
         "location": {
           "startingColumn": 34,
-          "startingLine": 143
+          "startingLine": 167
         }
       },
       {
@@ -111,7 +143,7 @@
         "key": "1. Download the IPSW tool for your device.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 147
+          "startingLine": 171
         }
       },
       {
@@ -119,7 +151,7 @@
         "key": "2. Extract the archive.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 151
+          "startingLine": 175
         }
       },
       {
@@ -127,7 +159,7 @@
         "key": "3. Open Terminal.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 152
+          "startingLine": 176
         }
       },
       {
@@ -135,7 +167,7 @@
         "key": "4. Navigate to the extracted folder:",
         "location": {
           "startingColumn": 34,
-          "startingLine": 153
+          "startingLine": 177
         }
       },
       {
@@ -143,7 +175,7 @@
         "key": "cd /path/to/ipsw_3.1.671_something_something/",
         "location": {
           "startingColumn": 34,
-          "startingLine": 154
+          "startingLine": 178
         }
       },
       {
@@ -151,7 +183,7 @@
         "key": "5. Extract the kernel:",
         "location": {
           "startingColumn": 34,
-          "startingLine": 159
+          "startingLine": 183
         }
       },
       {
@@ -159,7 +191,7 @@
         "key": "./ipsw extract --kernel [drag your ipsw here]",
         "location": {
           "startingColumn": 34,
-          "startingLine": 160
+          "startingLine": 184
         }
       },
       {
@@ -167,7 +199,7 @@
         "key": "6. Get the kernelcache file.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 165
+          "startingLine": 189
         }
       },
       {
@@ -175,7 +207,7 @@
         "key": "7. Transfer the kernelcache to your iCloud or iPhone.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 166
+          "startingLine": 190
         }
       },
       {
@@ -183,7 +215,7 @@
         "key": "8. Tap the button above and select the kernelcache, for example kernelcache.release.iPhone14,3.",
         "location": {
           "startingColumn": 34,
-          "startingLine": 167
+          "startingLine": 191
         }
       },
       {
@@ -191,7 +223,7 @@
         "key": "https://github.com/blacktop/ipsw/releases",
         "location": {
           "startingColumn": 34,
-          "startingLine": 148
+          "startingLine": 172
         }
       },
       {
@@ -199,7 +231,7 @@
         "key": "Keep Alive",
         "location": {
           "startingColumn": 28,
-          "startingLine": 176
+          "startingLine": 200
         }
       },
       {
@@ -207,7 +239,7 @@
         "key": "Disable Log Dividers",
         "location": {
           "startingColumn": 28,
-          "startingLine": 184
+          "startingLine": 208
         }
       },
       {
@@ -215,7 +247,7 @@
         "key": "Logs Display",
         "location": {
           "startingColumn": 28,
-          "startingLine": 185
+          "startingLine": 209
         }
       },
       {
@@ -223,7 +255,7 @@
         "key": "Display Mode",
         "location": {
           "startingColumn": 28,
-          "startingLine": 194
+          "startingLine": 218
         }
       },
       {
@@ -231,7 +263,7 @@
         "key": "Recursive Search in File Manager",
         "location": {
           "startingColumn": 28,
-          "startingLine": 200
+          "startingLine": 224
         }
       },
       {
@@ -239,7 +271,7 @@
         "key": "Show File Manager in Tabs",
         "location": {
           "startingColumn": 28,
-          "startingLine": 201
+          "startingLine": 225
         }
       },
       {
@@ -247,7 +279,7 @@
         "key": "Allow >10 dock icons",
         "location": {
           "startingColumn": 28,
-          "startingLine": 206
+          "startingLine": 230
         }
       }
     ]

@@ -21,6 +21,7 @@ dependencies: \
   /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/xpc.modulemap \
   /Users/miron/Projects/lara/lara/kexploit/pe/vfs.h \
   /Users/miron/Projects/lara/lara/kexploit/terminus_compat.h \
-  /Users/miron/Projects/lara/lara/kexploit/utils.h \
   /Users/miron/Projects/lara/lara/kexploit/offsets.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/miron/Projects/lara/lara/kexploit/offsets_profile.h \
+  /Users/miron/Projects/lara/lara/kexploit/utils.h

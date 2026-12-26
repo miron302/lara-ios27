@@ -31,6 +31,7 @@ struct SettingsView: View {
     @EnvironmentObject var mgr: laramgr
     
     @AppStorage("selectedMethod") private var selectedMethod: method = .hybrid
+    @AppStorage("kernelReadMode") private var kernelReadMode: String = "bulk"
     @AppStorage("keepAlive") private var keepAlive: Bool = false
     @AppStorage("keepSpringBoardRemoteCallAliveIOS16") private var keepSpringBoardRemoteCallAliveIOS16: Bool = false
     
@@ -48,6 +49,14 @@ struct SettingsView: View {
     
     @AppStorage("rcDockUnlimited") private var rcDockUnlimited: Bool = false
     
+    private func applyKernelReadMode(_ mode: String) {
+        if mode == "bulk" {
+            tm_set_read_mode(TMReadModeBulk)
+        } else {
+            tm_set_read_mode(TMReadModeANE)
+        }
+    }
+
     var body: some View {
         NavigationStack {
             List {
@@ -64,6 +73,21 @@ struct SettingsView: View {
                     }
                     .pickerStyle(.segmented)
                     
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Kernel Read Mode")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                        Picker("Kernel Read Mode", selection: $kernelReadMode) {
+                            Text("ANE").tag("ane")
+                            Text("Bulk").tag("bulk")
+                        }
+                        .pickerStyle(.segmented)
+                        .onChange(of: kernelReadMode) { newValue in
+                            applyKernelReadMode(newValue)
+                        }
+                    }
+                    .padding(.vertical, 4)
+
                     NavigationLink("Modify Offsets", destination: OffsetManagementView())
                 }
                 
@@ -208,6 +232,7 @@ struct SettingsView: View {
                 #endif
             }
             .navigationTitle("Settings")
+            .onAppear { applyKernelReadMode(kernelReadMode) }
             .fileImporter(isPresented: $showkcacheimport, allowedContentTypes: [.data], allowsMultipleSelection: false) { result in
                 switch result {
                 case .success(let urls):

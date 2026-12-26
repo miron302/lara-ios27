@@ -8,4 +8,6 @@ dependencies: \
   /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/DarwinFoundation3.modulemap \
   /Users/miron/Projects/lara/lara/kexploit/pe/sbx.h \
   /Users/miron/Projects/lara/lara/kexploit/utils.h \
-  /Users/miron/Projects/lara/lara/kexploit/terminus_compat.h
+  /Users/miron/Projects/lara/lara/kexploit/terminus_compat.h \
+  /Users/miron/Projects/lara/lara/kexploit/offsets.h \
+  /Users/miron/Projects/lara/lara/kexploit/offsets_profile.h

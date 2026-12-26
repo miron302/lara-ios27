@@ -10,4 +10,5 @@ dependencies: \
   /Users/miron/Projects/lara/lara/kexploit/terminus/target_profile.h \
   /Users/miron/Projects/lara/lara/kexploit/offsets.h \
   /Users/miron/Projects/lara/lara/kexploit/utils.h \
-  /Users/miron/Projects/lara/lara/kexploit/pe/xpaci.h
+  /Users/miron/Projects/lara/lara/kexploit/pe/xpaci.h \
+  /Users/miron/Projects/lara/lara/kexploit/offsets_profile.h

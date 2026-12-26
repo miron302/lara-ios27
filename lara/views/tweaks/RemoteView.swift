@@ -295,7 +295,7 @@ struct RemoteView: View {
                                 if mgr.eu1progress + mgr.eu2progress == 2 {
                                     Image(systemName: "checkmark.circle")
                                         .foregroundColor(.green)
-                                } else if mgr.dsattempted && mgr.dsfailed {
+                                } else if mgr.tmattempted && mgr.tmfailed {
                                     Image(systemName: "xmark.circle")
                                         .foregroundColor(.red)
                                 }

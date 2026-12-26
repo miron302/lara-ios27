@@ -1,0 +1,12 @@
+{
+  "/Users/miron/Projects/lara/lara/classes/tweaks/darkboard/IconThemeGalleryManager.swift" : {
+    "abi-baseline-json" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.abi.json",
+    "const-values" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.swiftconstvalues",
+    "dependencies" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.d",
+    "diagnostics" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.dia",
+    "objc-header" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-Swift.h",
+    "swiftdoc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.swiftdoc",
+    "swiftmodule" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.swiftmodule",
+    "swiftsourceinfo" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.swiftsourceinfo"
+  }
+}

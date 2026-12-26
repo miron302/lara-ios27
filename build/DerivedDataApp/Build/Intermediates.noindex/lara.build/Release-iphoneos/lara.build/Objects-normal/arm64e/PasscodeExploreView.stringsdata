@@ -1,0 +1,72 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/passcode/PasscodeExploreView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Explore Passcode Themes",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search themes or authors",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "Passcode Themes",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 136,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading themes…",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not load themes.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Retry",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Import Theme",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 151
+        }
+      }
+    ]
+  },
+  "version": 1
+}

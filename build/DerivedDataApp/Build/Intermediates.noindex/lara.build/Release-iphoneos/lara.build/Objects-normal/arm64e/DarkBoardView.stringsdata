@@ -1,0 +1,160 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/broken/darkboard/DarkBoardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "DarkBoard",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apply Themes",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "DarkBoard",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 104,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Initialize SBX first. This icon themer uses SBX-backed file reads and writes, then restores backups after the respring fixup.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "Import a folder, `.theme`, or `.zip` containing `IconBundles/<bundle-id>.png` icons.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "Explore",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Overrides",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Themes",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 129
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld imported",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Not enough icons for preview",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 270
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 281
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 287
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selected: %lld",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 287
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 296
+        }
+      },
+      {
+        "comment": "",
+        "key": "Overrides",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 358
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove Override",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 388
+        }
+      },
+      {
+        "comment": "",
+        "key": "Current override",
+        "location": {
+          "startingColumn": 101,
+          "startingLine": 404
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tap to set",
+        "location": {
+          "startingColumn": 122,
+          "startingLine": 404
+        }
+      }
+    ]
+  },
+  "version": 1
+}

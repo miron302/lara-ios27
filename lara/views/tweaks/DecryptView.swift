@@ -169,7 +169,7 @@ struct DecryptView: View {
 
     func startDecrypt(_ app: DecryptApp) {
         guard decryptingbid == nil && pendingdecrypt == nil else { return }
-        guard mgr.dsready else { errormsg = "Darksword not ready, run the exploit first."; return }
+        guard mgr.tmready else { errormsg = "Terminus not ready, run the exploit first."; return }
         guard mgr.sbxready else { errormsg = "Sandbox not escaped."; return }
 
         let appurl = URL(fileURLWithPath: app.bundlePath)

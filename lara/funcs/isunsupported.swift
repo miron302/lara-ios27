@@ -19,39 +19,22 @@ func devicemachine() -> String {
     }
 }
 
-func hasmie() -> Bool {
-    let machine = devicemachine()
-    
-    if machine.contains("iPhone18,") {
-        return true
-    }
-    
-    return false
-}
-
 func isunsupported() -> Bool {
     let v = ProcessInfo.processInfo.operatingSystemVersion
-    
-    if v.majorVersion < 16 {
+
+    if v.majorVersion != 27 {
         return true
     }
-    
-    if v.majorVersion > 26 {
+
+    // Terminus support is tied to exact device and OS build pairs, not just
+    // an iOS version range. The profile table in Terminus is authoritative.
+    if !tm_is_supported_device() {
         return true
     }
-    
-    if v.majorVersion == 26 {
-        if v.minorVersion > 0 { return true }
-        if v.minorVersion == 0 && v.patchVersion > 1 { return true }
-    }
-    
-    if hasmie() {
-        return true
-    }
-    
+
     if isdebugged() {
         return true
     }
-    
+
     return false
 }

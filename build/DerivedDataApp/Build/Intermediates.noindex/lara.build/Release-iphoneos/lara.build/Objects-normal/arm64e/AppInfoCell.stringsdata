@@ -1,0 +1,16 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/AppInfoCell.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Version %@ (%@)",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 19
+        }
+      }
+    ]
+  },
+  "version": 1
+}

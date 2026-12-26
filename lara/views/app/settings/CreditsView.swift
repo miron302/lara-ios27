@@ -14,7 +14,10 @@ struct CreditsView: View {
                 LinkCreditCell(name: "roooot", description: "Main Developer", url: "https://github.com/rooootdev") {
                     LinkCreditIcon(url: "https://github.com/rooootdev.png")
                 }
-                LinkCreditCell(name: "wh1te4ever", description: "Made darksword-kexploit-fun", url: "https://github.com/wh1te4ever") {
+                LinkCreditCell(name: "Revealer team (0xjohnny, @ecc521)", description: "Terminus kernel exploit and KASLR resolver", url: "https://github.com/Revealer-team/Terminus") {
+                    LinkCreditIcon(url: "https://github.com/Revealer-team")
+                }
+                LinkCreditCell(name: "wh1te4ever", description: "darksword-kexploit-fun / RemoteCall foundation", url: "https://github.com/wh1te4ever") {
                     LinkCreditIcon(url: "https://github.com/wh1te4ever.png")
                 }
                 LinkCreditCell(name: "Duy Tran", description: "Various remotecall-related improvements and features", url: "https://github.com/khanhduytran0") {

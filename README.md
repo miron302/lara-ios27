@@ -4,8 +4,7 @@
   <br>
   <h1>LARA</h1>
 
-  <p>A customization toolbox that utilizes DarkSword. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.</p>
-  <p>iOS 16.7.2 has been tested on A12 (iPhone XS Max). Other iOS 16.x versions may also work, but have not been tested yet.</p>
+  <p>A customization toolbox that utilizes <a href="https://github.com/Revealer-team/Terminus">Terminus</a>. iOS 27.0 - iOS 27.2.1 on supported device/build pairs.</p>
   <p>star this repo please :P</p>
 </div>
 
@@ -36,21 +35,29 @@
 </p>
 
 ## Support
+
+Support is tied to an exact device and OS build pair, not an iOS version alone (Terminus profiles are authoritative).
+
 | iOS Version | Support Status |
 | - | - |
-| iOS 16.x |  Possible ¹ |
-| iOS 16.7.2 |  Tested, needs more testing |
-| iOS 17.0 - iOS 18.7.1 | Supported |
-| iOS 18.7.2+ | Not Supported |
-| iOS 26.0 - iOS 26.0.1 | Supported |
-| iOS 26.1+ | Not Supported |
+| iOS 27.0 - iOS 27.2.1 | Supported on Terminus device/build profiles |
+| iOS 27.3 beta 1 (`24C5037i`) and later | Not Supported (patched) |
+| iOS 26.x and earlier | Not Supported |
 
-¹ While *technically* affected by the exploit lara abuses, offsets havent been found for these versions and lara therefore doesnt support them.
+Terminus has been tested on these device/build pairs:
+
+| Device | iOS Version | Build |
+| - | - | - |
+| iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` |
+| iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` |
+| iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |
+| iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 / 27.2.1 | `24A446` / `24B156` |
+| iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
+| iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
 
 Important Notes:
-- This tool does **not** work on M5 or A19 (Pro) devices regardless of iOS version because of MIE.
-- YMMV on M-series CPUs. If you are on an M-series device, try going to lara settings, selecting `Modify Offsets`, and setting `t1sz_boot` to `0x11`.
-- Issues involving lara not working on either unsupported or *technically* supported versions will be closed immediately.
+- Known offsets are for the supported iOS 27 builds. If needed, you can override individual offsets in lara settings under `Modify Offsets`.
+- Issues involving lara on unsupported devices or builds will be closed immediately.
 
 ## Releases
 <p align="center">
@@ -97,7 +104,7 @@ Important Notes:
 - FTP Server
 
 ## Known Issues
-- wont work on M5, A19 and A19 Pro due to MTE
+- only exact device/build profiles supported by Terminus work
 - the kernel may panic when lara is closed from the app switcher.
 - dirtyzero does not work.
 - apps don't detect JIT enabled however they are enabled.
@@ -130,7 +137,8 @@ Important Notes:
 - respringing is needed to apply springboard changes such as font changes.
 
 ## Credits
-- opa334 for the kernel exploit poc, ChOma and XPF
+- Revealer team (0xjohnny, @ecc521) for the Terminus kernel exploit and KASLR resolver
+- opa334 for ChOma and XPF
 - AppInstaller iOS for help with offsets
 - AlfieCG for libgrabkernel2
 - 0xjohnny for the OTA Update blocker implementation 

@@ -1,0 +1,136 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/VarCleanView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "VarClean",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Selected Items?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 122
+        }
+      },
+      {
+        "comment": "",
+        "key": "Status",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Matches",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup enabled via sandbox escape.",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Detection only. Escape the sandbox to delete matched paths.",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "No blacklisted residue from VarCleanRules.json was found.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "🔗",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "🗂️",
+        "location": {
+          "startingColumn": 82,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "📄",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select All",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clean",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete %lld matched path%@?",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 128
+        }
+      }
+    ]
+  },
+  "version": 1
+}

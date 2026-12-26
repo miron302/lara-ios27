@@ -1,0 +1,24 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/LicenseView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Licenses",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy to Clipboard",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 53
+        }
+      }
+    ]
+  },
+  "version": 1
+}

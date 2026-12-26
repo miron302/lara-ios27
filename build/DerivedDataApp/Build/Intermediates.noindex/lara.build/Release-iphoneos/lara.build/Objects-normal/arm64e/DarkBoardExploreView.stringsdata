@@ -1,0 +1,96 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/broken/darkboard/DarkBoardExploreView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Explore",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search themes or authors",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "No themes matched your search.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 110
+        }
+      },
+      {
+        "comment": "",
+        "key": "Theme Gallery",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 104,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not load the Cowabunga gallery.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Retry",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading themes...",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 103
+        }
+      },
+      {
+        "comment": "",
+        "key": "Imported",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 174
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reimport Theme",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 195
+        }
+      },
+      {
+        "comment": "",
+        "key": "Import Theme",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 195
+        }
+      }
+    ]
+  },
+  "version": 1
+}

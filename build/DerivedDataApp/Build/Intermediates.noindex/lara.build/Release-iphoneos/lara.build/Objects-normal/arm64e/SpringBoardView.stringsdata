@@ -1,0 +1,72 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/sbcustomizer/SpringBoardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "SpringBoard Tools",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apply",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset all",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Option",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Color",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set notification banner color",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Blur:",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 132
+        }
+      }
+    ]
+  },
+  "version": 1
+}

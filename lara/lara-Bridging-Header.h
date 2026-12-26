@@ -6,7 +6,7 @@
 @import UIKit;
 #import <Foundation/Foundation.h>
 
-#import "darksword.h"
+#import "terminus_compat.h"
 #import "offsets.h"
 #import "utils.h"
 #import "vnode.h"
@@ -17,7 +17,6 @@
 #import "rc.h"
 #import "RemoteCall.h"
 #import "decrypt.h"
-#import "persistence.h"
 #import "ota.h"
 #import "screentime.h"
 

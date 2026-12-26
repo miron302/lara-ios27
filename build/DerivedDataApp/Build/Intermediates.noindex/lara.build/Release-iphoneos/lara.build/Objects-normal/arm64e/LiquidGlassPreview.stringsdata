@@ -1,0 +1,24 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/liquidglass/LiquidGlassPreview.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "App Notification",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "This is a notification!",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 25
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/app/settings/CreditsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Credits",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 51
+        }
+      }
+    ]
+  },
+  "version": 1
+}

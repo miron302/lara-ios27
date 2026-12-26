@@ -94,7 +94,7 @@ struct JitView: View {
                                         Text("Enable")
                                     }
                                 }
-                                .disabled(enablingbid != nil || !mgr.dsready)
+                                .disabled(enablingbid != nil || !mgr.tmready)
                             }
                         }
                     }
@@ -167,7 +167,7 @@ struct JitView: View {
 
     private func enablejit(bundleID: String) {
         guard enablingbid == nil else { return }
-        guard mgr.dsready else {
+        guard mgr.tmready else {
 	            globallogger.log("kernel r/w not ready")
 	            return
 	        }

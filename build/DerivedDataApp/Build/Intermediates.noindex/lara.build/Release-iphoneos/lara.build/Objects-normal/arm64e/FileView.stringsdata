@@ -1,0 +1,32 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/fm/FileView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edit",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 97,
+          "startingLine": 110
+        }
+      }
+    ]
+  },
+  "version": 1
+}

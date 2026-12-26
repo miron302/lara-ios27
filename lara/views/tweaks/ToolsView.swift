@@ -43,7 +43,7 @@ struct ToolsView: View {
     
     var body: some View {
         List {
-            if !mgr.dsready {
+            if !mgr.tmready {
                 Section {
                     Text("Kernel R/W is not ready. Run the exploit first.")
                         .foregroundColor(.secondary)
@@ -89,7 +89,7 @@ struct ToolsView: View {
                 HStack {
                     Text("ourproc: ")
                     Spacer()
-                    Text(mgr.dsready ? String(format: "0x%llx", ds_get_our_proc()) : "N/A")
+                    Text(mgr.tmready ? String(format: "0x%llx", tm_get_our_proc()) : "N/A")
                         .foregroundColor(.secondary)
                         .monospaced()
                 }
@@ -97,7 +97,7 @@ struct ToolsView: View {
                 HStack {
                     Text("ourtask: ")
                     Spacer()
-                    Text(mgr.dsready ? String(format: "0x%llx", ds_get_our_task()) : "N/A")
+                    Text(mgr.tmready ? String(format: "0x%llx", tm_get_our_task()) : "N/A")
                         .foregroundColor(.secondary)
                         .monospaced()
                 }
@@ -260,7 +260,7 @@ struct ToolsView: View {
                 Text(status ?? "")
             }
         .onAppear {
-            if mgr.dsready {
+            if mgr.tmready {
                 getaslrstate()
                 isaslr = aslrstate
             }

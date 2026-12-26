@@ -1,0 +1,24 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/fm/SantanderView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "File Manager Not Ready!",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Go back to the homepage, click Run Exploit, and then click Initalize System.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 52
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,56 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/SystemColor.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "SystemColors",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "[Respring](https://roooot.dev/respring.html) to apply. \n",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "Yupa",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "The original [SystemColors Patcher](https://yupa-tt.github.io/SystemColor/).",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 221
+        }
+      },
+      {
+        "comment": "",
+        "key": "Credits",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 235
+        }
+      }
+    ]
+  },
+  "version": 1
+}

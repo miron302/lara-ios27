@@ -1,0 +1,471 @@
+{
+  "" : {
+    "const-values" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.swiftconstvalues",
+    "dependencies" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.d",
+    "diagnostics" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.dia",
+    "emit-module-dependencies" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary-emit-module.dia",
+    "pch" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara-primary.swiftdeps"
+  },
+  "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GeneratedAssetSymbols.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GeneratedAssetSymbols.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/AppInfo.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfo.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfo.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfo.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Extensions/VariableBlur.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VariableBlur.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VariableBlur.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VariableBlur.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Functions/Alertinator.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Alertinator.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Alertinator.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Alertinator.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Functions/Exitinator.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Exitinator.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Exitinator.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Exitinator.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Functions/Hapticinator.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Hapticinator.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Hapticinator.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Hapticinator.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Functions/Shareinator.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Shareinator.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Shareinator.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Shareinator.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/AppInfoCell.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfoCell.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfoCell.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppInfoCell.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/GetLicenseDict.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GetLicenseDict.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GetLicenseDict.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GetLicenseDict.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/LicenseView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LicenseView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LicenseView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LicenseView.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/Settings/LinkCreditCell.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LinkCreditCell.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LinkCreditCell.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LinkCreditCell.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/WelcomeSheet/WelcomeSheetRow.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetRow.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetRow.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetRow.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/App/WelcomeSheet/WelcomeSheetView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WelcomeSheetView.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/PartyUI.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PartyUI.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PartyUI.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PartyUI.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/ButtonLabel.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ButtonLabel.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ButtonLabel.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ButtonLabel.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/FancyButtonStyle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FancyButtonStyle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FancyButtonStyle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FancyButtonStyle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/NavigationLabel.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/NavigationLabel.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/NavigationLabel.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/NavigationLabel.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/PrimaryButtonStyle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PrimaryButtonStyle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PrimaryButtonStyle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PrimaryButtonStyle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/TinyButtonStyle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyButtonStyle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyButtonStyle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyButtonStyle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Buttons/TranslucentButtonStyle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TranslucentButtonStyle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TranslucentButtonStyle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TranslucentButtonStyle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/DesignStyle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DesignStyle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DesignStyle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DesignStyle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Effects/FadeAnimation.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FadeAnimation.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FadeAnimation.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FadeAnimation.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Effects/OverlayBackground.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OverlayBackground.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OverlayBackground.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OverlayBackground.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Indicators/CompactAlert.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CompactAlert.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CompactAlert.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CompactAlert.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Indicators/InfoBadge.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/InfoBadge.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/InfoBadge.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/InfoBadge.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Indicators/PlainAlert.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainAlert.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainAlert.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainAlert.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Indicators/TinyInfoPlatter.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyInfoPlatter.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyInfoPlatter.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TinyInfoPlatter.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Inputs/PlainToggle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainToggle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainToggle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlainToggle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Inputs/PlatterToggle.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlatterToggle.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlatterToggle.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PlatterToggle.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Inputs/TextFieldBackground.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldBackground.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldBackground.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldBackground.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Inputs/TextFieldButton.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldButton.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldButton.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TextFieldButton.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Lists/HeaderDropdown.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderDropdown.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderDropdown.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderDropdown.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Lists/HeaderLabel.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderLabel.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderLabel.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/HeaderLabel.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Lists/SectionPlatter.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SectionPlatter.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SectionPlatter.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SectionPlatter.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Lists/ThemedHeaderLabel.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ThemedHeaderLabel.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ThemedHeaderLabel.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ThemedHeaderLabel.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Terminal/TerminalHeader.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalHeader.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalHeader.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalHeader.o"
+  },
+  "/Users/miron/Projects/lara/lara/PartyUI/UI/Terminal/TerminalPlatter.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalPlatter.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalPlatter.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TerminalPlatter.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/Logger.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Logger.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Logger.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/Logger.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/laramgr.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/laramgr.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/laramgr.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/laramgr.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/tweaks/darkboard/IconThemeGalleryManager.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeGalleryManager.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeGalleryManager.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeGalleryManager.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/tweaks/darkboard/IconThemeManager.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeManager.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeManager.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/IconThemeManager.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/tweaks/passcode/PasscodeGalleryManager.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeGalleryManager.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeGalleryManager.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeGalleryManager.o"
+  },
+  "/Users/miron/Projects/lara/lara/classes/zipmgr.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/zipmgr.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/zipmgr.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/zipmgr.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/fetchkcache.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/fetchkcache.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/fetchkcache.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/fetchkcache.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/getbmhash.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/getbmhash.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/getbmhash.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/getbmhash.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/helpers.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/helpers.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/helpers.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/helpers.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/isdebugged.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isdebugged.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isdebugged.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isdebugged.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/islcinstalled.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/islcinstalled.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/islcinstalled.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/islcinstalled.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/isunsupported.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isunsupported.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isunsupported.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/isunsupported.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/keepalive.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/keepalive.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/keepalive.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/keepalive.o"
+  },
+  "/Users/miron/Projects/lara/lara/funcs/resizetoapprox.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/resizetoapprox.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/resizetoapprox.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/resizetoapprox.o"
+  },
+  "/Users/miron/Projects/lara/lara/lara.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/lara.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/app/ContentView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ContentView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ContentView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ContentView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/app/LogsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LogsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LogsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LogsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/app/settings/CreditsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CreditsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CreditsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CreditsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/app/settings/OffsetManagementView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OffsetManagementView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OffsetManagementView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OffsetManagementView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/app/settings/SettingsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SettingsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SettingsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SettingsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/fm/DirectoryView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DirectoryView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DirectoryView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DirectoryView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/fm/FileInfoSheet.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileInfoSheet.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileInfoSheet.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileInfoSheet.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/fm/FileSystemHelpers.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileSystemHelpers.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileSystemHelpers.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileSystemHelpers.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/fm/FileView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FileView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/fm/SantanderView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SantanderView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SantanderView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SantanderView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/other/respring.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/respring.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/respring.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/respring.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/AppsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/AppsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/CardView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CardView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CardView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CardView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/CustomView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CustomView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CustomView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CustomView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/DecryptView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DecryptView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DecryptView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DecryptView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/FontPicker.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FontPicker.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FontPicker.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/FontPicker.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/JitView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/JitView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/JitView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/JitView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/OTAView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OTAView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OTAView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/OTAView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/RemoteView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/RemoteView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/RemoteView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/RemoteView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/ScreenTimeView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ScreenTimeView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ScreenTimeView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ScreenTimeView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/ShowHiddenIconsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ShowHiddenIconsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ShowHiddenIconsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ShowHiddenIconsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/SystemColor.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SystemColor.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SystemColor.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SystemColor.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/ToolsView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ToolsView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ToolsView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/ToolsView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/TweaksView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TweaksView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TweaksView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/TweaksView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/VarCleanView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VarCleanView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VarCleanView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/VarCleanView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/WhitelistView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WhitelistView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WhitelistView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/WhitelistView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/broken/CCView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CCView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CCView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/CCView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/broken/darkboard/DarkBoardExploreView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardExploreView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardExploreView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardExploreView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/broken/darkboard/DarkBoardView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/DarkBoardView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/dirtyZero/dirtyZeroTweakArray.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroTweakArray.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroTweakArray.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroTweakArray.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/dirtyZero/dirtyZeroView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/dirtyZeroView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/liquidglass/LiquidGlassPreview.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassPreview.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassPreview.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassPreview.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/liquidglass/LiquidGlassView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/LiquidGlassView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/mobilegestalt/GestaltFileView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltFileView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltFileView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltFileView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/mobilegestalt/GestaltView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/GestaltView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/passcode/PasscodeExploreView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeExploreView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeExploreView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeExploreView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/passcode/PasscodeRepoView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeRepoView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeRepoView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeRepoView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/passcode/PasscodeView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/PasscodeView.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/sbcustomizer/SBCustomizerHandler.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SBCustomizerHandler.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SBCustomizerHandler.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SBCustomizerHandler.o"
+  },
+  "/Users/miron/Projects/lara/lara/views/tweaks/sbcustomizer/SpringBoardView.swift" : {
+    "index-unit-output-path" : "/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SpringBoardView.o",
+    "llvm-bc" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SpringBoardView.bc",
+    "object" : "/Users/miron/Projects/lara/build/DerivedDataApp/Build/Intermediates.noindex/lara.build/Release-iphoneos/lara.build/Objects-normal/arm64e/SpringBoardView.o"
+  }
+}

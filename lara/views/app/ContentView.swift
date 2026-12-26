@@ -64,14 +64,14 @@ struct ContentView: View {
     private var KRWSection: some View {
         Section {
             LabeledContent(content: {
-                if mgr.dsready {
+                if mgr.tmready {
                     Image(systemName: "checkmark.circle")
-                } else if mgr.dsrunning {
+                } else if mgr.tmrunning {
                     HStack {
-                        Text("\(Int(mgr.dsprogress * 100))%")
+                        Text("\(Int(mgr.tmprogress * 100))%")
                         ProgressView()
                     }
-                } else if mgr.dsattempted && mgr.dsfailed {
+                } else if mgr.tmattempted && mgr.tmfailed {
                     Image(systemName: "xmark.circle")
                 }
             }) {
@@ -79,7 +79,7 @@ struct ContentView: View {
                     offsets_init()
                     mgr.run()
                 })
-                .disabled(mgr.dsready || mgr.dsrunning || isdebugged())
+                .disabled(mgr.tmready || mgr.tmrunning || isdebugged())
             }
             
             if !mgr.hasOffsets {
@@ -115,7 +115,7 @@ struct ContentView: View {
                         Text("Fetch Kernelcache")
                     }
                 }
-                .disabled(dlingkcache || !mgr.dsready)
+                .disabled(dlingkcache || !mgr.tmready)
             } else {
                 if selectedmethod == .hybrid {
                     LabeledContent(content: {
@@ -134,7 +134,7 @@ struct ContentView: View {
                             mgr.vfsinit()
                             mgr.sbxescape()
                         })
-                        .disabled(!mgr.hasOffsets || !mgr.dsready || mgr.vfsrunning || mgr.sbxrunning || (mgr.vfsready && mgr.sbxready))
+                        .disabled(!mgr.hasOffsets || !mgr.tmready || mgr.vfsrunning || mgr.sbxrunning || (mgr.vfsready && mgr.sbxready))
                     }
                 }
                 
@@ -145,7 +145,7 @@ struct ContentView: View {
                             Image(systemName: "checkmark.circle")
                         } else if mgr.vfsrunning {
                             HStack {
-                                Text("\(Int(mgr.dsprogress * 100))%")
+                                Text("\(Int(mgr.tmprogress * 100))%")
                                 ProgressView()
                             }
                         } else if mgr.vfsattempted && mgr.vfsfailed {
@@ -155,7 +155,7 @@ struct ContentView: View {
                         Button("Initialize VFS", action: {
                             mgr.vfsinit()
                         })
-                        .disabled(!mgr.dsready || mgr.vfsready || mgr.vfsrunning || isdebugged())
+                        .disabled(!mgr.tmready || mgr.vfsready || mgr.vfsrunning || isdebugged())
                     }
                 }
                 
@@ -176,7 +176,7 @@ struct ContentView: View {
                         Button("Escape Sandbox", action: {
                             mgr.sbxescape()
                         })
-                        .disabled(!mgr.dsready || mgr.sbxready || mgr.sbxrunning || isdebugged())
+                        .disabled(!mgr.tmready || mgr.sbxready || mgr.sbxrunning || isdebugged())
                     }
                 }
             }
@@ -218,7 +218,7 @@ struct ContentView: View {
                             }
                         }
                     })
-                    .disabled(!mgr.dsready || isdebugged() || mgr.rcrunning || mgr.rcready)
+                    .disabled(!mgr.tmready || isdebugged() || mgr.rcrunning || mgr.rcready)
                 }
                 
                 // destroy remotecall
@@ -278,7 +278,7 @@ struct ContentView: View {
     private var DebugSection: some View {
         Group {
             if weonadebugbuild_pjbweouttahereexclamationmark {
-                if mgr.dsready {
+                if mgr.tmready {
                     Section(header: HeaderLabel(text: "Debug Only", icon: "ant")) {
                         LabeledContent("kernel_base") {
                             Text(String(format: "0x%llx", mgr.kernbase))

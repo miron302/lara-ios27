@@ -1,0 +1,24 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/app/settings/OffsetManagementView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Offsets",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "0x0",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 63
+        }
+      }
+    ]
+  },
+  "version": 1
+}

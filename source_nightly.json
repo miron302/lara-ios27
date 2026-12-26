@@ -1,6 +1,6 @@
 {
   "name": "lara nightly",
-  "subtitle": "A customization toolbox that utilizes DarkSword.",
+  "subtitle": "A customization toolbox that utilizes Terminus.",
   "description": "",
   "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
   "headerURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/icon.png",
@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.roooot.lara",
       "developerName": "rooootdev & lara team",
       "subtitle": "This is the nightly testing build for lara.",
-      "localizedDescription": "This is the nightly testing build for lara. Only use this if you're interested in new features and do not care about stability. lara is a customization toolbox that utilizes DarkSword. Supports iOS 16.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.\n\nFor more information, check out our GitHub! https://github.com/rooootdev/lara. Join the Discord if you'd like to report any bugs! https://discord.gg/gw8PcRF3Jr.",
+      "localizedDescription": "This is the nightly testing build for lara. Only use this if you're interested in new features and do not care about stability. lara is a customization toolbox that utilizes Terminus. Supports iOS 27.0 - iOS 27.2.1 on supported device/build pairs.\n\nFor more information, check out our GitHub! https://github.com/rooootdev/lara. Join the Discord if you'd like to report any bugs! https://discord.gg/gw8PcRF3Jr.",
       "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
       "tintColor": "#5CA399",
       "versions": [
@@ -25,7 +25,7 @@
           "size": 3450675,
           "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
           "localizedDescription": "",
-          "minOSVersion": "16.0"
+          "minOSVersion": "27.0"
         }
       ],
       "appPermissions": {}

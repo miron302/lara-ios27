@@ -1,0 +1,48 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/classes/tweaks/darkboard/IconThemeManager.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Icon Fixup",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 826
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fixing apps...",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 806
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fixup complete",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 806
+        }
+      },
+      {
+        "comment": "",
+        "key": "Please wait",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 819
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 819
+        }
+      }
+    ]
+  },
+  "version": 1
+}

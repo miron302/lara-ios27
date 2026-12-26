@@ -1,0 +1,56 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/mobilegestalt/GestaltFileView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Gestalt File",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Modifying MobileGestalt is INCREDIBLY DANGEROUS and may lead to your device getting bricked. Do NOT touch anything in here unless you are absoluetely sure you know what you are doing!",
+        "location": {
+          "startingColumn": 89,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export Original MobileGestalt",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export MobileGestalt from Filesystem",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export Current MobileGestalt",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dictionary",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 111
+        }
+      }
+    ]
+  },
+  "version": 1
+}

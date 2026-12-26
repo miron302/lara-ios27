@@ -70,7 +70,7 @@ struct TweaksView: View {
                 
                 NavigationLink("Extra Tools", destination: ToolsView())
             }
-            .disabled(!mgr.dsready)
+            .disabled(!mgr.tmready)
             .navigationTitle("Tweaks")
             .toolbar {
                 if selectedlogsdisplaymode == .toolbar {

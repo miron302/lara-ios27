@@ -1,0 +1,32 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/broken/CCView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Control Center",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 21
+        }
+      },
+      {
+        "comment": "",
+        "key": "RespringCC",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uses lara's respring helper.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 18
+        }
+      }
+    ]
+  },
+  "version": 1
+}

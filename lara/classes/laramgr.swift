@@ -53,11 +53,11 @@ private func clearImmutableForOverwriteIfNeeded(path: String) -> String? {
 final class laramgr: ObservableObject {
     @Published var log: String = ""
     @Published var hasOffsets: Bool = false
-    @Published var dsrunning: Bool = false
-    @Published var dsready: Bool = false
-    @Published var dsattempted: Bool = false
-    @Published var dsfailed: Bool = false
-    @Published var dsprogress: Double = 0.0
+    @Published var tmrunning: Bool = false
+    @Published var tmready: Bool = false
+    @Published var tmattempted: Bool = false
+    @Published var tmfailed: Bool = false
+    @Published var tmprogress: Double = 0.0
     @Published var kernbase: UInt64 = 0
     @Published var kernslide: UInt64 = 0
     
@@ -109,53 +109,53 @@ final class laramgr: ObservableObject {
     }
     
     func run(completion: ((Bool) -> Void)? = nil) {
-        guard !dsrunning else { return }
-        dsrunning = true
-        dsready = false
-        dsfailed = false
-        dsattempted = true
-        dsprogress = 0.0
+        guard !tmrunning else { return }
+        tmrunning = true
+        tmready = false
+        tmfailed = false
+        tmattempted = true
+        tmprogress = 0.0
         log = ""
         
-        ds_set_log_callback { messageCStr in
+        tm_set_log_callback { messageCStr in
             guard let messageCStr else { return }
             let message = String(cString: messageCStr)
             DispatchQueue.main.async {
-                laramgr.shared.logmsg("(ds) \(message)")
+                laramgr.shared.logmsg("(terminus) \(message)")
             }
         }
-        ds_set_progress_callback { progress in
+        tm_set_progress_callback { progress in
             DispatchQueue.main.async {
-                laramgr.shared.dsprogress = progress
+                laramgr.shared.tmprogress = progress
             }
         }
         
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            let result = ds_run()
+            let result = tm_run()
             
             DispatchQueue.main.async {
                 guard let self else { return }
-                self.dsrunning = false
-                let success = result == 0 && ds_is_ready()
+                self.tmrunning = false
+                let success = result == 0 && tm_is_ready()
                 if success {
-                    self.dsready = true
-                    self.dsfailed = false
-                    self.kernbase = ds_get_kernel_base()
-                    self.kernslide = ds_get_kernel_slide()
-                    self.logmsg("\n(ds) exploit success!")
-                    self.logmsg(String(format: "(ds) kernel_base:  0x%llx", self.kernbase))
-                    self.logmsg(String(format: "(ds) kernel_slide: 0x%llx\n", self.kernslide))
-                    globallogger.log("(ds) exploit success!")
-                    globallogger.log(String(format: "(ds) kernel_base:  0x%llx", self.kernbase))
-                    globallogger.log(String(format: "(ds) kernel_slide: 0x%llx", self.kernslide))
+                    self.tmready = true
+                    self.tmfailed = false
+                    self.kernbase = tm_get_kernel_base()
+                    self.kernslide = tm_get_kernel_slide()
+                    self.logmsg("\n(terminus) exploit success!")
+                    self.logmsg(String(format: "(terminus) kernel_base:  0x%llx", self.kernbase))
+                    self.logmsg(String(format: "(terminus) kernel_slide: 0x%llx\n", self.kernslide))
+                    globallogger.log("(terminus) exploit success!")
+                    globallogger.log(String(format: "(terminus) kernel_base:  0x%llx", self.kernbase))
+                    globallogger.log(String(format: "(terminus) kernel_slide: 0x%llx", self.kernslide))
                     globallogger.divider()
                 } else {
-                    self.dsfailed = true
+                    self.tmfailed = true
                     self.logmsg("\nexploit failed.\n")
                     globallogger.log("exploit failed.")
                     globallogger.divider()
                 }
-                self.dsprogress = 1.0
+                self.tmprogress = 1.0
                 completion?(success)
             }
         }
@@ -169,33 +169,33 @@ final class laramgr: ObservableObject {
     }
     
     func kread64(address: UInt64) -> UInt64 {
-        guard dsready else { return 0 }
-        return ds_kread64(address)
+        guard tmready else { return 0 }
+        return tm_kread64(address)
     }
     
     func kwrite64(address: UInt64, value: UInt64) {
-        guard dsready else { return }
-        ds_kwrite64(address, value)
+        guard tmready else { return }
+        tm_kwrite64(address, value)
     }
     
     func kread32(address: UInt64) -> UInt32 {
-        guard dsready else { return 0 }
-        return ds_kread32(address)
+        guard tmready else { return 0 }
+        return tm_kread32(address)
     }
     
     func kwrite32(address: UInt64, value: UInt32) {
-        guard dsready else { return }
-        ds_kwrite32(address, value)
+        guard tmready else { return }
+        tm_kwrite32(address, value)
     }
     
     func panic() {
-        guard dsready else { return }
+        guard tmready else { return }
         
         globallogger.log("triggering panic")
         DispatchQueue.main.asyncAfter(deadline: .now() + 5) {
-            let kernbase = ds_get_kernel_base()
+            let kernbase = tm_get_kernel_base()
             globallogger.log("writing to read-only memory at kernel base")
-            ds_kwrite64(kernbase, 0xDEADBEEF)
+            tm_kwrite64(kernbase, 0xDEADBEEF)
         }
     }
     
@@ -204,7 +204,7 @@ final class laramgr: ObservableObject {
     }
     
     func vfsinit(completion: ((Bool) -> Void)? = nil) {
-        guard dsready, hasOffsets, !vfsrunning else { return }
+        guard tmready, hasOffsets, !vfsrunning else { return }
         vfs_setlogcallback(laramgr.vfslogcallback)
         vfs_setprogresscallback { progress in
             DispatchQueue.main.async {
@@ -236,7 +236,7 @@ final class laramgr: ObservableObject {
     }
     
     func sbxescape(completion: ((Bool) -> Void)? = nil) {
-        guard dsready, hasOffsets, !sbxrunning else { return }
+        guard tmready, hasOffsets, !sbxrunning else { return }
         sbxattempted = true
         sbxfailed = false
         sbxrunning = true
@@ -244,7 +244,7 @@ final class laramgr: ObservableObject {
         sbx_setlogcallback(laramgr.sbxlogcallback)
         
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            let r = sbx_escape(ds_get_our_proc())
+            let r = sbx_escape(tm_get_our_proc())
             DispatchQueue.main.async {
                 guard let self else { return }
                 self.sbxready = (r == 0)
@@ -686,7 +686,7 @@ final class laramgr: ObservableObject {
     
     #if !DISABLE_REMOTECALL
     func rcinit(process: String, migbypass: Bool = false, completion: ((Bool) -> Void)? = nil) {
-        guard dsready, !rcready else {
+        guard tmready, !rcready else {
             completion?(false)
             return
         }
@@ -723,7 +723,7 @@ final class laramgr: ObservableObject {
     }
     
     func rcinitDaemon(serviceName: String, framework: String? = nil, process: String, migbypass: Bool = false, completion: ((RemoteCall?) -> Void)? = nil) {
-        guard dsready, let sbProc else {
+        guard tmready, let sbProc else {
             completion?(nil)
             return
         }
@@ -775,39 +775,6 @@ final class laramgr: ObservableObject {
         }
     }
 
-    func stashKRWToLaunchd(completion: ((Bool) -> Void)? = nil) {
-        guard dsready, !rcrunning else {
-            completion?(false)
-            return
-        }
-
-        rcrunning = true
-        rcLastError = nil
-        logmsg("(persist) manually transferring KRW primitives to launchd...")
-
-        DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            let success = transfer_krw_to_launchd()
-
-            DispatchQueue.main.async {
-                guard let self else { return }
-                self.rcrunning = false
-                if success {
-                    self.rcLastError = nil
-                    self.logmsg("(persist) manual KRW transfer to launchd succeeded")
-                } else {
-                    let error = RemoteCall.lastInitError()
-                    self.rcLastError = error
-                    if let error, !error.isEmpty {
-                        self.logmsg("(persist) manual KRW transfer to launchd failed: \(error)")
-                    } else {
-                        self.logmsg("(persist) manual KRW transfer to launchd failed")
-                    }
-                }
-                completion?(success)
-            }
-        }
-    }
-    
     //  params:
     //  - name: function to call
     //  - args: up to 8 args in registers (x0-x7) and extra args passed to stack pointer

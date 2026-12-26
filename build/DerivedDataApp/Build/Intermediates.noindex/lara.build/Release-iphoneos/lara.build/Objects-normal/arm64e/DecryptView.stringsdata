@@ -1,0 +1,96 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/tweaks/DecryptView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "App Decrypt",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sandbox escape not ready. Run the sandbox escape first.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Status",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading...",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "No matches.",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "Encrypted",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 377
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unencrypted",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 379
+        }
+      },
+      {
+        "comment": "",
+        "key": "Not eligible",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 381
+        }
+      },
+      {
+        "comment": "",
+        "key": "Decrypt",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 392
+        }
+      },
+      {
+        "comment": "",
+        "key": "Decrypt",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 398
+        }
+      }
+    ]
+  },
+  "version": 1
+}

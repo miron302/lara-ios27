@@ -1,0 +1,240 @@
+{
+  "source": "/Users/miron/Projects/lara/lara/views/fm/DirectoryView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 336
+        }
+      },
+      {
+        "comment": "",
+        "key": "File Manager Info",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 376
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Get Info",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 166
+        }
+      },
+      {
+        "comment": "",
+        "key": "Share",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 172
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rename",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Replace With Clipboard",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 185
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chmod",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 192
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chown",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 204
+        }
+      },
+      {
+        "comment": "",
+        "key": "This file manager is powered by vfs namecache lookups, not full directory enumeration. It may display inaccurate information.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 210
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upload File",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "New Folder",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 261
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create File",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 271
+        }
+      },
+      {
+        "comment": "",
+        "key": "Paste",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 277
+        }
+      },
+      {
+        "comment": "",
+        "key": "Paste (Replace)",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sort A-Z",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 289
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sort Z-A",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sort",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 298
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hide hidden files",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 305
+        }
+      },
+      {
+        "comment": "",
+        "key": "Display hidden files",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 305
+        }
+      },
+      {
+        "comment": "",
+        "key": "Go to Root",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 311
+        }
+      },
+      {
+        "comment": "",
+        "key": "Go to Home",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 317
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 97,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 337
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete %@?",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 347
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 377
+        }
+      },
+      {
+        "comment": "",
+        "key": "This browser is powered by vfs namecache lookups, not full directory enumeration. Some folders may appear empty unless entries are already cached. Symlinks may also be shown as files even when their targets are directories.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 379
+        }
+      }
+    ]
+  },
+  "version": 1
+}
